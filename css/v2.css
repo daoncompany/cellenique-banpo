@@ -338,3 +338,10 @@ a,summary{touch-action:manipulation;-webkit-tap-highlight-color:rgb(179 18 31 / 
 footer address p{display:grid;grid-template-columns:2em 1fr;align-items:baseline}
 footer address a{justify-self:start}
 #care{scroll-margin-top:80px}
+
+/* 예약·채널 버튼 (링크는 data-link 자리에 나중에 넣음) */
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.btns .dot.action{margin-top:0}
+.links{display:grid;grid-template-columns:repeat(2,minmax(5.5em,max-content));column-gap:16px}
+footer address .links a{display:inline-block;min-height:44px;line-height:44px}
+details .btns{margin:12px 0 20px}

@@ -148,3 +148,8 @@ footer{background:#2f2f33;color:#bbb;text-align:center;font-size:13px;padding:32
   .cta{left:calc(50% - 140px);right:auto;width:280px;bottom:16px}
   .totop{right:16px;bottom:16px}
 }
+
+/* 예약·채널 버튼 */
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.faq .btns{padding-bottom:18px}
+.btns .book.wide{min-width:136px}
